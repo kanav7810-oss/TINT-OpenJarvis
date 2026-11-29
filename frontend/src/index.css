@@ -754,3 +754,38 @@
   background: var(--color-accent);
   text-decoration: none;
 }
+
+/* TINT preference: quiet dark neutrals, warm text, muted brass accent. */
+:root:not(.light),
+.dark {
+  --color-bg: #151617;
+  --color-bg-secondary: #1c1e20;
+  --color-bg-tertiary: #242628;
+  --color-surface: #1c1e20;
+  --color-sidebar: rgba(24, 26, 27, 0.96);
+  --color-border: rgba(215, 211, 203, 0.13);
+  --color-border-subtle: rgba(215, 211, 203, 0.07);
+  --color-text: #f0ede6;
+  --color-text-secondary: #aaa69d;
+  --color-text-tertiary: #888781;
+  --color-text-inverse: #151617;
+  --color-accent: #b89f78;
+  --color-accent-hover: #d3bb91;
+  --color-accent-subtle: rgba(184, 159, 120, 0.12);
+  --color-accent-glow: rgba(184, 159, 120, 0.18);
+  --color-accent-amber: #d3ad79;
+  --color-accent-amber-hover: #e4c48a;
+  --color-accent-amber-subtle: rgba(211, 173, 121, 0.12);
+  --color-accent-blue-subtle: rgba(184, 159, 120, 0.12);
+  --color-success: #91b6a0;
+  --color-warning: #d3ad79;
+  --color-error: #d8877e;
+  --color-code-bg: #191b1c;
+  --color-input-bg: #191b1c;
+  --color-input-border: rgba(184, 159, 120, 0.22);
+  --color-user-bubble: rgba(184, 159, 120, 0.14);
+  --color-user-bubble-text: #f0ede6;
+  --color-on-accent: #151617;
+  --color-disabled-bg: #242628;
+  color-scheme: dark;
+}
